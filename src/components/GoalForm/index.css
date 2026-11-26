@@ -1,0 +1,87 @@
+.goal-form-container {
+  max-width: 1200px;
+  width: calc(100% - 40px);
+  margin: 25px auto;
+  padding: 25px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+}
+
+.goal-form-heading {
+  color: #1e293b;
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  color: #334155;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  background-color: #ffffff;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #6366f1;
+}
+
+.form-group textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.add-goal-button {
+  background-color: #6366f1;
+  color: #ffffff;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.add-goal-button:hover {
+  background-color: #4f46e5;
+}
+
+.cancel-edit-button {
+  background-color: #e2e8f0;
+  color: #334155;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-left: 10px;
+}
+
+.cancel-edit-button:hover {
+  background-color: #cbd5e1;
+}
+
+@media (max-width: 480px) {
+  .goal-form-container {
+    width: calc(100% - 24px);
+    padding: 18px;
+  }
+}
